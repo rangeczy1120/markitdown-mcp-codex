@@ -105,4 +105,3 @@ scripts/      测试、验证、Word 生成与审计脚本
 - [Microsoft MarkItDown](https://github.com/microsoft/markitdown)
 - [MarkItDown MCP package](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp)
 - [Codex MCP documentation](https://developers.openai.com/codex/mcp)
-
